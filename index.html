@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>조영재 - 개발자 포트폴리오</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Poppins', sans-serif;
+        }
+        .typing-animation {
+            border-right: 3px solid #3b82f6;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3s steps(30, end), blink-caret 0.5s step-end infinite;
+        }
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+        @keyframes blink-caret {
+            from, to {
+                border-color: transparent;
+            }
+            50% {
+                border-color: #3b82f6;
+            }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .fade-in.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .navbar-scroll {
+            background-color: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-blue-950 via-blue-900 to-slate-900 text-white">
+    <!-- Navbar -->
+    <nav id="navbar" class="sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-blue-400 to-sky-400 bg-clip-text text-transparent">
+                        JYJ
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-white hover:text-blue-400 transition-colors duration-300">About</a>
+                    <a href="#skills" class="text-white hover:text-blue-400 transition-colors duration-300">Skills</a>
+                    <a href="#projects" class="text-white hover:text-blue-400 transition-colors duration-300">Projects</a>
+                    <a href="#contact" class="text-white hover:text-blue-400 transition-colors duration-300">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-white hover:text-blue-400 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#about" class="block py-2 text-white hover:text-blue-400 transition-colors">About</a>
+                <a href="#skills" class="block py-2 text-white hover:text-blue-400 transition-colors">Skills</a>
+                <a href="#projects" class="block py-2 text-white hover:text-blue-400 transition-colors">Projects</a>
+                <a href="#contact" class="block py-2 text-white hover:text-blue-400 transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8">
+        <div class="text-center fade-in show">
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold mb-4">
+                <span class="typing-animation">조영재</span>
+            </h1>
+            <p class="text-2xl sm:text-3xl text-blue-400 mb-6">개발자</p>
+            <p class="text-lg sm:text-xl text-blue-200 mb-8 max-w-2xl mx-auto">
+                커머스 도메인에서 3년간 SI 개발 경험을 가진 풀스택 개발자입니다.
+                <br>깔끔한 코드와 사용자 중심의 솔루션을 만드는 것을 좋아합니다.
+            </p>
+            <a href="#projects" class="inline-block bg-blue-500 hover:bg-blue-400 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105">
+                포트폴리오 보기
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-blue-900/30 backdrop-blur-sm">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-center fade-in">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="fade-in">
+                    <div class="bg-gradient-to-br from-blue-400 to-sky-400 p-1 rounded-lg">
+                        <div class="bg-blue-900 rounded-lg p-8 h-64 flex items-center justify-center">
+                            <i class="fas fa-user-tie text-6xl text-blue-400"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in">
+                    <p class="text-lg text-blue-200 leading-relaxed mb-6">
+                        안녕하세요. 저는 3년차 커머스 도메인 SI 개발자입니다.
+                    </p>
+                    <p class="text-base text-blue-300 leading-relaxed mb-6">
+                        백엔드에서 Java와 Spring을 중심으로 견고한 API를 설계하고,
+                        프론트엔드에서는 TypeScript와 React로 반응형 UI를 구현합니다.
+                        또한 Docker를 활용한 컨테이너화와 배포 자동화에도 관심이 많습니다.
+                    </p>
+                    <p class="text-base text-blue-300 leading-relaxed">
+                        최신 기술을 학습하고 팀과 함께 성장하는 것을 즐기며,
+                        사용자 경험을 고려한 효율적인 솔루션 개발에 집중합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center fade-in">Tech Stack</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <!-- Java -->
+                <div class="fade-in bg-blue-800/50 backdrop-blur-sm p-6 rounded-lg text-center hover:bg-blue-700/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="mb-4 flex justify-center">
+                        <i class="fab fa-java text-5xl text-orange-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Java</h3>
+                    <span class="inline-block bg-blue-600 px-3 py-1 rounded-full text-sm">Backend</span>
+                </div>
+
+                <!-- Spring -->
+                <div class="fade-in bg-blue-800/50 backdrop-blur-sm p-6 rounded-lg text-center hover:bg-blue-700/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="mb-4 flex justify-center">
+                        <i class="fas fa-leaf text-5xl text-green-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Spring</h3>
+                    <span class="inline-block bg-blue-600 px-3 py-1 rounded-full text-sm">Framework</span>
+                </div>
+
+                <!-- TypeScript -->
+                <div class="fade-in bg-blue-800/50 backdrop-blur-sm p-6 rounded-lg text-center hover:bg-blue-700/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="mb-4 flex justify-center">
+                        <i class="fab fa-js text-5xl text-blue-300"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">TypeScript</h3>
+                    <span class="inline-block bg-blue-600 px-3 py-1 rounded-full text-sm">Language</span>
+                </div>
+
+                <!-- React -->
+                <div class="fade-in bg-blue-800/50 backdrop-blur-sm p-6 rounded-lg text-center hover:bg-blue-700/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="mb-4 flex justify-center">
+                        <i class="fab fa-react text-5xl text-cyan-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">React</h3>
+                    <span class="inline-block bg-blue-600 px-3 py-1 rounded-full text-sm">Frontend</span>
+                </div>
+
+                <!-- Docker -->
+                <div class="fade-in bg-blue-800/50 backdrop-blur-sm p-6 rounded-lg text-center hover:bg-blue-700/50 transition-all duration-300 transform hover:scale-105">
+                    <div class="mb-4 flex justify-center">
+                        <i class="fab fa-docker text-5xl text-sky-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Docker</h3>
+                    <span class="inline-block bg-blue-600 px-3 py-1 rounded-full text-sm">DevOps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-blue-900/30 backdrop-blur-sm">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-12 text-center fade-in">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="fade-in bg-gradient-to-br from-blue-800 to-blue-900 rounded-lg overflow-hidden border border-blue-700 hover:border-blue-500 transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-blue-500/30 flex flex-col">
+                    <div class="bg-gradient-to-r from-blue-600 to-sky-600 p-6 h-40 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-blue-300">커머스 플랫폼</h3>
+                        <p class="text-blue-200 mb-4 flex-grow">
+                            대규모 B2B 커머스 플랫폼의 주문 및 결제 시스템을 구축했습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Java</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Spring</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">MySQL</span>
+                        </div>
+                        <button class="bg-blue-500 hover:bg-blue-400 text-white font-semibold py-2 px-4 rounded transition-colors duration-300 w-full">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="fade-in bg-gradient-to-br from-blue-800 to-blue-900 rounded-lg overflow-hidden border border-blue-700 hover:border-blue-500 transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-blue-500/30 flex flex-col">
+                    <div class="bg-gradient-to-r from-sky-600 to-blue-600 p-6 h-40 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-blue-300">대시보드 시스템</h3>
+                        <p class="text-blue-200 mb-4 flex-grow">
+                            실시간 판매 현황과 통계를 한눈에 볼 수 있는 관리자 대시보드를 개발했습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">TypeScript</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">D3.js</span>
+                        </div>
+                        <button class="bg-blue-500 hover:bg-blue-400 text-white font-semibold py-2 px-4 rounded transition-colors duration-300 w-full">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="fade-in bg-gradient-to-br from-blue-800 to-blue-900 rounded-lg overflow-hidden border border-blue-700 hover:border-blue-500 transition-all duration-300 transform hover:scale-105 hover:shadow-lg hover:shadow-blue-500/30 flex flex-col">
+                    <div class="bg-gradient-to-r from-blue-600 to-indigo-600 p-6 h-40 flex items-center justify-center">
+                        <i class="fas fa-container-storage text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2 text-blue-300">배포 자동화</h3>
+                        <p class="text-blue-200 mb-4 flex-grow">
+                            Docker와 Kubernetes를 활용하여 CI/CD 파이프라인을 구축하고 배포를 자동화했습니다.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Docker</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">K8s</span>
+                            <span class="bg-blue-700 text-blue-200 px-3 py-1 rounded-full text-sm">Jenkins</span>
+                        </div>
+                        <button class="bg-blue-500 hover:bg-blue-400 text-white font-semibold py-2 px-4 rounded transition-colors duration-300 w-full">
+                            자세히 보기
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h2 class="text-4xl font-bold mb-8">Let's Connect</h2>
+            <p class="text-lg text-blue-200 mb-8">
+                새로운 프로젝트나 협업 기회에 항상 열려있습니다.
+                <br>편하게 연락주세요!
+            </p>
+            <a href="mailto:jyj1143@gmail.com" class="inline-block bg-blue-500 hover:bg-blue-400 text-white font-semibold py-4 px-10 rounded-lg transition-all duration-300 transform hover:scale-105 text-lg">
+                <i class="fas fa-envelope mr-3"></i>이메일 보내기
+            </a>
+            <div class="mt-8 flex justify-center space-x-6">
+                <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors text-2xl">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors text-2xl">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+                <a href="#" class="text-blue-400 hover:text-blue-300 transition-colors text-2xl">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 backdrop-blur-sm py-8 px-4 sm:px-6 lg:px-8 border-t border-blue-800">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="text-blue-400 mb-2">
+                © 2024 조영재. All rights reserved.
+            </p>
+            <p class="text-blue-500 text-sm">
+                Built with <span class="text-red-400">♥</span> using HTML, CSS, JavaScript & Tailwind CSS
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-scroll');
+            } else {
+                navbar.classList.remove('navbar-scroll');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

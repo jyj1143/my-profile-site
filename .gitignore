@@ -1,0 +1,28 @@
+# IDE Settings
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+.env.local
+.env.*.local
+
+# Node modules (if using npm/yarn in future)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+out/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
